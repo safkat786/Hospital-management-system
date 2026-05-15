@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hospital Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">Medizone</div>
+    <nav class="navbar" id="navbar">
+      <a href="#home">Home</a>
+      <a href="services">Services</a>
+      <a href="#appointment">Appointment</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Welcome to Medizone Hospital</h1>
+    <p>Your Health, Our Priority</p>
+    <br>
+    <a href="#appointment" class="btn">Book Appointment</a>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="service-cards">
+      <div class="card">
+        <h3>Emergency Care</h3>
+        <p>24/7 emergency care with expert doctors.</p>
+      </div>
+      <div class="card">
+        <h3>Outpatient Services</h3>
+        <p>Quick and efficient outpatient services.</p>
+      </div>
+      <div class="card">
+        <h3>Diagnostics</h3>
+        <p>Advanced lab tests and imaging facilities.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="appointment" id="appointment">
+    <h2>Book an Appointment</h2>
+    <form id="patientForm">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="address" id="address" placeholder="address" required />
+      <input type="tel" id="phone" placeholder="Phone Number" required />
+      <select id="department" required>
+        <option value="">Select Department</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="Neurology">Neurology</option>
+        <option value="Orthopedics">Orthopedics</option>
+        <option value="dermatoligy">dermatology</option>
+        <option value="OPD">opd</option>
+      </select>
+      <button type="submit">submit</button>
+    </form>
+    <div id="formResponse"></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: contact@medicare.com</p>
+    <p>Phone: +123-456-7890</p>
+    <p>Address: 123 Health St, Wellness City</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 MediCare Hospital. All rights reserved.</p>
+  </footer>
+
+  <script src="script1.js"></script>
+</body>
+</html>
